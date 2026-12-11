@@ -1,4 +1,4 @@
-# Task Manager Frontend
+# TaskFlow Frontend
 
 A modern task management application built with Next.js 16, featuring team collaboration, Kanban boards, and real-time task tracking.
 

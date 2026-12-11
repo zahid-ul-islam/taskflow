@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: cloudy-wind-backend
+    name: taskflow-backend
     env: node
     region: oregon
     buildCommand: npm install --production=false && npm run build

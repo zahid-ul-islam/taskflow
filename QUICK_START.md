@@ -1,11 +1,11 @@
-# Task Manager - Quick Start Guide
+# TaskFlow - Quick Start Guide
 
 ## 🚀 Getting Started in 5 Minutes
 
 ### Step 1: Install Backend Dependencies
 
 ```powershell
-cd C:\Cloudy_Wind\backend
+cd taskflow\backend
 npm install
 ```
 
@@ -30,7 +30,7 @@ npm run dev
 Open a **new terminal**:
 
 ```powershell
-cd C:\Cloudy_Wind\frontend
+cd taskflow\frontend
 npm install
 ```
 
@@ -207,8 +207,8 @@ Want to enhance your app? Consider adding:
 
 ## 📚 Documentation
 
-- **Backend README**: `C:\Cloudy_Wind\backend\README.md`
-- **Frontend README**: `C:\Cloudy_Wind\frontend\README.md`
+- **Backend README**: `backend/README.md`
+- **Frontend README**: `frontend/README.md`
 - **Full Walkthrough**: Check the artifacts in this conversation
 
 ---

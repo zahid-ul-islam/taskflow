@@ -20,7 +20,7 @@ export default function HomePage() {
               <Kanban className="h-6 w-6 text-white" />
             </div>
             <span className="text-2xl font-bold gradient-text">
-              Cloudy Wind
+              TaskFlow
             </span>
           </div>
           <div className="flex items-center space-x-4">

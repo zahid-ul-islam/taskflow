@@ -69,7 +69,7 @@ export default function DashboardHeader() {
             href="/dashboard"
             className="text-xl font-bold bg-gradient-to-r from-violet-600 to-indigo-600 bg-clip-text text-transparent"
           >
-            Cloudy Wind
+            TaskFlow
           </Link>
           <nav className="hidden md:flex items-center space-x-4 ml-8">
             <Link

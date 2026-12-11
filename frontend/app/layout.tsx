@@ -6,7 +6,7 @@ import { AuthProvider } from "@/context/AuthContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Cloudy Wind - Project Management",
+  title: "TaskFlow - Project Management",
   description:
     "A modern task management application built with Next.js and Express",
 };

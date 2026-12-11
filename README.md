@@ -1,11 +1,11 @@
-# Task Manager - Complete Project
+# TaskFlow - Project & Task Management Platform
 
 A full-stack Jira-like task management application with team collaboration and Kanban boards.
 
 ## 📁 Project Structure
 
 ```
-Cloudy_Wind/
+taskflow/
 ├── backend/     # Express + TypeScript + MongoDB
 │   ├── src/
 │   │   ├── config/           # Database configuration
@@ -42,6 +42,7 @@ Cloudy_Wind/
 See **[QUICK_START.md](./QUICK_START.md)** for detailed setup instructions.
 
 **TL;DR:**
+
 ```powershell
 # Backend
 cd backend
@@ -60,29 +61,34 @@ Visit `http://localhost:3000`
 ## ✨ Features
 
 ### Authentication
+
 - ✅ JWT-based authentication
 - ✅ Secure password hashing (bcrypt)
 - ✅ Automatic token refresh
 - ✅ Protected routes
 
 ### Team Management
+
 - ✅ Create and manage teams
 - ✅ Invite members by email
 - ✅ Role-based permissions (Owner/Admin/Member)
 - ✅ Team settings
 
 ### Project Management
+
 - ✅ Create projects with unique keys
 - ✅ Multiple projects per team
 - ✅ Project descriptions and metadata
 
 ### Kanban Boards
+
 - ✅ Drag-and-drop tasks between columns
 - ✅ Custom column creation
 - ✅ Default columns (To Do, In Progress, Done)
 - ✅ Visual task organization
 
 ### Task Management
+
 - ✅ Create and edit tasks
 - ✅ Assign tasks to team members
 - ✅ Set priorities (Low/Medium/High/Urgent)
@@ -93,6 +99,7 @@ Visit `http://localhost:3000`
 ## 🛠️ Technology Stack
 
 ### Backend
+
 - **Express.js** - Web framework
 - **TypeScript** - Type safety
 - **MongoDB** + Mongoose - Database
@@ -101,6 +108,7 @@ Visit `http://localhost:3000`
 - **CORS** - Cross-origin support
 
 ### Frontend
+
 - **Next.js 16** - React framework with App Router
 - **TypeScript** - Type safety
 - **Tailwind CSS** - Utility-first CSS
@@ -119,12 +127,14 @@ Visit `http://localhost:3000`
 ## 🎯 API Endpoints
 
 ### Authentication
+
 - `POST /api/auth/register` - Register user
 - `POST /api/auth/login` - Login user
 - `GET /api/auth/me` - Get current user
 - `POST /api/auth/refresh` - Refresh token
 
 ### Teams
+
 - `GET /api/teams` - List teams
 - `POST /api/teams` - Create team
 - `GET /api/teams/:id` - Get team
@@ -134,6 +144,7 @@ Visit `http://localhost:3000`
 - `DELETE /api/teams/:id/members/:userId` - Remove member
 
 ### Projects
+
 - `GET /api/projects` - List projects
 - `POST /api/projects` - Create project
 - `GET /api/projects/:id` - Get project
@@ -141,6 +152,7 @@ Visit `http://localhost:3000`
 - `DELETE /api/projects/:id` - Delete project
 
 ### Columns
+
 - `GET /api/columns/projects/:projectId/columns` - List columns
 - `POST /api/columns/projects/:projectId/columns` - Create column
 - `PUT /api/columns/:id` - Update column
@@ -148,6 +160,7 @@ Visit `http://localhost:3000`
 - `PUT /api/columns/reorder` - Reorder columns
 
 ### Tasks
+
 - `GET /api/tasks/projects/:projectId/tasks` - List tasks
 - `POST /api/tasks` - Create task
 - `GET /api/tasks/:id` - Get task
@@ -159,9 +172,10 @@ Visit `http://localhost:3000`
 ## 🔒 Environment Variables
 
 ### Backend (.env)
+
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/task-manager
+MONGODB_URI=mongodb://localhost:27017/taskflow
 JWT_SECRET=your-secret-key
 JWT_REFRESH_SECRET=your-refresh-secret-key
 JWT_EXPIRE=1h
@@ -171,6 +185,7 @@ FRONTEND_URL=http://localhost:3000
 ```
 
 ### Frontend (.env.local)
+
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:5000/api
 ```

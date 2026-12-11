@@ -1,7 +1,7 @@
 {
-  "name": "cloudy-wind",
+  "name": "taskflow",
   "version": "1.0.0",
-  "description": "Cloudy Wind Task Manager",
+  "description": "TaskFlow Project & Task Management Platform",
   "scripts": {
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
     "dev:backend": "cd backend && npm run dev",

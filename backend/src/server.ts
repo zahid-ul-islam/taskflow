@@ -36,7 +36,7 @@ app.use(
 // Health check / root route
 app.get("/", (_req, res) => {
   res.json({
-    message: "Cloudy Wind API is running",
+    message: "TaskFlow API is running",
     version: "1.0.0",
     endpoints: {
       auth: "/api/auth",

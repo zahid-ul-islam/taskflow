@@ -1,4 +1,4 @@
-# Task Manager Backend
+# TaskFlow Backend
 
 Backend API for a Jira-like task management system built with Express, TypeScript, and MongoDB.
 
@@ -45,7 +45,7 @@ cp .env.example .env
 4. Update the `.env` file with your configuration:
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/task-manager
+MONGODB_URI=mongodb://localhost:27017/taskflow
 JWT_SECRET=your-secret-key-here
 JWT_REFRESH_SECRET=your-refresh-secret-key-here
 JWT_EXPIRE=1h
