@@ -29,11 +29,14 @@ This guide will walk you through deploying the **TaskFlow** application.
 5.  **Environment Variables**:
     - Scroll down to the **Environment Variables** section.
     - Add the following keys and values (copy them from your local `backend/.env` file):
-        - `MONGO_URI`: Your MongoDB connection string.
+        - `MONGODB_URI`: Your MongoDB connection string (must be named exactly `MONGODB_URI`).
         - `JWT_SECRET`: Your secret key for JWT.
+        - `JWT_REFRESH_SECRET`: Your refresh-token secret.
+        - `JWT_EXPIRE`: Access-token lifetime (e.g., `1h`).
+        - `JWT_REFRESH_EXPIRE`: Refresh-token lifetime (e.g., `7d`).
         - `NODE_ENV`: `production`
         - `PORT`: `10000` (Render uses this port by default, but good to be explicit).
-        - `FRONTEND_URL`: Your Vercel frontend URL (e.g., `https://taskflow-frontend.vercel.app`). You can update this *after* deploying the frontend.
+        - `FRONTEND_URL`: Your **exact** Vercel production URL, with no trailing slash (e.g., `https://<your-project>.vercel.app` or `https://taskflow.yourdomain.com`). Copy it from the Vercel project's **Domains** tab after deploying the frontend.
 6.  **Create Web Service**:
     - Click **Create Web Service**.
     - Wait for the deployment to finish. You should see "Live" in the status.
@@ -51,6 +54,8 @@ This guide will walk you through deploying the **TaskFlow** application.
     - **Project Name**: `taskflow-frontend` (or your preferred name).
     - **Framework Preset**: `Next.js` (Vercel should auto-detect this).
     - **Root Directory**: Click **Edit** and select `frontend`.
+
+    > **About the `.vercel.app` domain:** Vercel subdomains are global and first-come, first-served across all accounts. Common names like `taskflow.vercel.app`, `taskflow-frontend.vercel.app`, and `taskflow-platform.vercel.app` are already taken by other projects, so you **cannot** add them to your project. Vercel automatically assigns your project a unique production domain (usually `<project-name>.vercel.app`, or `<project-name>-<hash>.vercel.app` when the name is taken). Use that domain as-is, or attach a custom domain you own.
 5.  **Environment Variables**:
     - Expand the **Environment Variables** section.
     - Add the following variable:
@@ -66,6 +71,8 @@ This guide will walk you through deploying the **TaskFlow** application.
 
 ## Troubleshooting
 
+-   **"Cannot add `<name>.vercel.app` since it's already assigned to another project"**: This is expected. `*.vercel.app` domains are global across Vercel and can only belong to one project. Don't try to claim a specific one — use the production domain Vercel assigned to your project (Project → **Domains**), or connect a custom domain you own. If the domain belongs to an old project of yours, remove it from that project first; if that project was deleted, contact [Vercel support](https://vercel.com/help) to release it.
+-   **Wrong environment variable name**: The backend reads `MONGODB_URI` (not `MONGO_URI`). A typo here makes the server fail to connect to the database on startup.
 -   **CORS Issues**: If you see CORS errors in the browser console, you might need to update the `cors` configuration in `backend/src/server.ts` to allow your new Vercel domain.
     -   *Quick Fix*: Set `origin: "*"` in your backend `cors` options temporarily, or add your Vercel domain to the allowed origins list and redeploy the backend.
 -   **Database Connection**: If the backend fails to start, double-check your `MONGO_URI` in Render environment variables. Ensure your MongoDB Atlas IP whitelist allows access from anywhere (0.0.0.0/0) or specifically from Render's IPs (which can change).
