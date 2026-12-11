@@ -36,7 +36,7 @@ This guide will walk you through deploying the **TaskFlow** application.
         - `JWT_REFRESH_EXPIRE`: Refresh-token lifetime (e.g., `7d`).
         - `NODE_ENV`: `production`
         - `PORT`: `10000` (Render uses this port by default, but good to be explicit).
-        - `FRONTEND_URL`: Your **exact** Vercel production URL, with no trailing slash (e.g., `https://<your-project>.vercel.app` or `https://taskflow.yourdomain.com`). Copy it from the Vercel project's **Domains** tab after deploying the frontend.
+        - `FRONTEND_URL`: Your **exact** Vercel production URL, with no trailing slash (e.g., `https://taskflow-zahid.vercel.app` or `https://taskflow.yourdomain.com`). Copy it from the Vercel project's **Domains** tab after deploying the frontend.
 6.  **Create Web Service**:
     - Click **Create Web Service**.
     - Wait for the deployment to finish. You should see "Live" in the status.
@@ -51,11 +51,11 @@ This guide will walk you through deploying the **TaskFlow** application.
 3.  **Import Git Repository**:
     - Find your `taskflow` repository and click **Import**.
 4.  **Configure Project**:
-    - **Project Name**: `taskflow-frontend` (or your preferred name).
+    - **Project Name**: `taskflow-zahid` (must be globally unique — plain names like `taskflow` are already taken).
     - **Framework Preset**: `Next.js` (Vercel should auto-detect this).
     - **Root Directory**: Click **Edit** and select `frontend`.
 
-    > **About the `.vercel.app` domain:** Vercel subdomains are global and first-come, first-served across all accounts. Common names like `taskflow.vercel.app`, `taskflow-frontend.vercel.app`, and `taskflow-platform.vercel.app` are already taken by other projects, so you **cannot** add them to your project. Vercel automatically assigns your project a unique production domain (usually `<project-name>.vercel.app`, or `<project-name>-<hash>.vercel.app` when the name is taken). Use that domain as-is, or attach a custom domain you own.
+    > **About the `.vercel.app` domain:** Vercel subdomains are global and first-come, first-served across all accounts. Common names like `taskflow.vercel.app`, `taskflow-frontend.vercel.app`, and `taskflow-platform.vercel.app` are already taken by other projects, so you **cannot** add them to your project. Using the project name `taskflow-zahid` gives you `https://taskflow-zahid.vercel.app` (currently unused). Vercel may still append a hash if the name is taken, so always confirm the exact URL in Project → **Domains**. You can also attach a custom domain you own.
 5.  **Environment Variables**:
     - Expand the **Environment Variables** section.
     - Add the following variable:
